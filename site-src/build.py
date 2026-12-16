@@ -142,7 +142,7 @@ class Builder:
         links_html=''.join(f'<a href="{esc(rel(current,self.nav_path(lang,k)))}"'+(' class="active" aria-current="page"' if k==active else "")+f'>{esc(tr(v,lang))}</a>' for k,v in PAGES.items())
         alternate_link=rel(current,alternate)
         lang_html=f'<a href="{esc(alternate_link if lang=="ja" else rel(current,current))}"'+(' class="active" aria-current="page"' if lang=="en" else '')+'>EN</a>'+f'<a href="{esc(alternate_link if lang=="en" else rel(current,current))}"'+(' class="active" aria-current="page"' if lang=="ja" else '')+'>JP</a>'
-        page_title=self.title(lang)+" | "+title
+        page_title = "R. Arai | Website"
         contents=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(page_title)}</title><link rel="stylesheet" href="{esc(rel(current,self.css_name))}"><link rel="alternate" hreflang="{'en' if lang=='ja' else 'ja'}" href="{esc(alternate_link)}"></head><body><header class="header"><div class="shell"><div class="header-inner"><div class="language" aria-label="Language">{lang_html}</div></div><nav class="nav" aria-label="Main navigation">{links_html}</nav></div></header><main class="shell">{inner}</main><footer class="footer"><div class="shell">© {esc(self.data.get("year",""))} {esc(self.title(lang))}</div></footer></body></html>'''
         # Collapse only inter-element whitespace, preserving data and text literally.
         p=self.out/current;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(contents,encoding="utf-8")
