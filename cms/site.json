@@ -1,0 +1,531 @@
+{
+  "settings": {
+    "default_lang": "en",
+    "show_featured_on_home": "true"
+  },
+  "profile": {
+    "name_en": "Reiji Arai",
+    "name_jp": "新井 怜児",
+    "field_en": "Astronomy & Radio Astronomy",
+    "field_jp": "天文学・電波天文学",
+    "catchphrase": "Exploring galaxies through data science.",
+    "affiliation_en_1": "Master's Student, Department of Science, Graduate School of Integrated Science and Technology, Shizuoka University",
+    "affiliation_en_2": "Special Joint Research Student, National Astronomical Observatory of Japan (NAOJ)",
+    "affiliation_jp_1": "静岡大学大学院 総合科学技術研究科 理学専攻",
+    "affiliation_jp_2": "国立天文台 特別共同利用研究員",
+    "portrait_url": "images/c6b4b6383348ed3703283b25de0c8d60ffffbd1d88239804a796da81ba06af69.jpg",
+    "about_en": "I am currently a master's student at Shizuoka University and a Special Joint Research Student at the National Astronomical Observatory of Japan (NAOJ).\n\nMy primary research interests lie in star formation in galaxies and galaxy evolution across a wide range of spatial scales. In particular, I conduct research using observational data obtained from radio telescopes. I also develop novel data analysis methods using data science techniques, with an emphasis on the large-scale datasets expected from next-generation astronomical observations.",
+    "about_jp": "現在は、静岡大学大学院の修士課程に在籍し、国立天文台の受託大学院生として研究を行っています。\n\n様々なスケールで銀河における星形成と銀河進化に興味があります。特に、電波望遠鏡によって得られた観測データを用いて研究を行っています。また、次世代の天文観測によって得られる大規模データセットに着目し、データサイエンスを活用した新たな解析手法の開発にも取り組んでいます。",
+    "keywords": "#ALMA, #NOEMA, #IRAM30m #Galaxies, #GalaxyEvolution, #StarFormation, #RadioAstronomy, #DataScience, #MachineLearning, #DataDriven, #MatrixDecomposition"
+  },
+  "news": [
+    {
+      "id": "news-001",
+      "date": "2026-12",
+      "title_en": "My Website Is Now Live!",
+      "title_jp": "個人サイトがオープンしました！",
+      "image_url": "images/240a1eae5d200af6608ef3b92fb6b41df8802117cfb61d1a045e6ad80be0f814.png",
+      "description_en": "I have launched my personal research website!\nHere, I will share my research activities, publications, conference presentations, and recent updates.\nI look forward to sharing more about my research in the future.",
+      "description_jp": "個人の研究ウェブサイトを開設しました。\n今後は、研究活動や論文、学会発表、研究に関する近況などを随時更新していきます。",
+      "external_url": "",
+      "featured": false,
+      "sort_order": 1
+    }
+  ],
+  "research": [
+    {
+      "id": "project-1",
+      "category": "Project 1",
+      "title_en": "Data-Driven Spectral-Line and Continuum Separation",
+      "title_jp": "データ駆動型の輝線・連続波分離手法の開発",
+      "status": "Status: Manuscript submitted to ApJ",
+      "featured": true,
+      "description_en": "Recent advances in observational technology have enabled the detection of faint spectral lines that were previously difficult to detect. However, accurately separating spectral lines and continuum emission in observed spectra remains a significant challenge.\n\nTo address this challenge, I am developing a data-driven approach based on low-rank and sparse matrix decomposition. This approach offers the potential to separate spectral lines and continuum emission without requiring prior assumptions about the spectral shape of the continuum or the identification of line-free channels.\n\nA manuscript presenting the results of this research has been submitted to The Astrophysical Journal (ApJ).\n\nIn addition to validating this method using ALMA observations, I am currently extending its application to NOEMA observational data.",
+      "description_jp": "近年の観測技術の向上により、これまで検出が困難であった微弱な輝線が検出されるようになりました。その一方で、観測スペクトルに含まれる輝線と連続波を正確に分離することは、重要な課題となっています。\n\n私はこの課題を解決するため、低ランク・スパース行列分解を用いたデータ駆動型の解析手法を開発しています。この手法は、連続波のスペクトル形状や輝線を含まないチャンネル（line-free channels）を事前に仮定することなく、輝線と連続波を分離できる可能性を持っています。\n\n本研究の成果は、The Astrophysical Journal (ApJ) に投稿済みです。\n\n現在はALMAの観測データを用いた手法の検証に加え、NOEMAの観測データへの適用にも取り組んでいます。",
+      "keywords": "ALMA, NOEMA, ALCHEMI, ALMA-WSU, Matrix Decomposition, Non-parametric Methods, Data-Driven Analysis",
+      "image_url": "",
+      "caption_en": "Research Figure Slot (Project 1)",
+      "caption_jp": "研究図・解析結果スペース（Project 1）",
+      "sort_order": 1
+    },
+    {
+      "id": "project-2",
+      "category": "Project 2",
+      "title_en": "Machine Learning for Inferring the Physical Properties of the Interstellar Medium",
+      "title_jp": "機械学習を用いた星間物質の物理量推定",
+      "status": "Status: Ongoing Collaborative Research",
+      "featured": true,
+      "description_en": "Dust temperature is a key parameter for understanding the physical conditions of the interstellar medium (ISM). Conventionally, it is estimated through spectral energy distribution (SED) fitting of far-infrared dust emission. Molecular-line observations combined with machine learning offer an alternative approach to inferring the physical properties of the ISM.\n\nIn this project, I use 3 mm molecular-line data from the LEGO survey and follow-up 1 mm observations obtained with the APEX telescope toward the massive star-forming region W49A. Using random forest regression, I investigate the prediction of the interstellar radiation field (ISRF) strength, focusing on which molecular species and rotational transitions are particularly useful for this task.\n\nThis project is conducted in collaboration with Dr. Lukas Neumann at the European Southern Observatory (ESO).",
+      "description_jp": "ダスト温度は、星間物質の物理状態を理解するための重要なパラメータの一つです。従来、ダスト温度は遠赤外線におけるダスト放射のスペクトルエネルギー分布（SED）フィッティングによって推定されてきました。一方、分子輝線の観測データと機械学習を組み合わせることで、星間物質の物理状態を推定できる可能性があります。\n\n本研究では、大質量星形成領域W49Aを対象に、LEGOサーベイの3 mm帯分子輝線データとAPEX望遠鏡による1 mm帯の観測データを用いて、ランダムフォレストによる星間放射場強度の推定に取り組んでいます。特に、どの分子種や回転遷移が物理量の推定に有用であるかに着目しています。\n\n本研究は、European Southern Observatory（ESO）のDr. Lukas Neumannとの共同研究として進めています。",
+      "keywords": "Machine Learning, Random Forest, LEGO, APEX, ISM, Molecular Clouds, Dense Gas, Star Formation, ISRF",
+      "image_url": "",
+      "caption_en": "Research Figure Slot (Project 2)",
+      "caption_jp": "研究図・解析結果スペース（Project 2）",
+      "sort_order": 2
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-001",
+      "category": "Refereed",
+      "year": "2026",
+      "authors": "R. Arai et al.",
+      "title_en": "A Data-Driven Approach to Separating Spectral Lines and Continuum in 3D Datacubes.",
+      "title_jp": "",
+      "journal": "",
+      "volume_page": "",
+      "status_en": "Submitted to ApJ",
+      "status_jp": "ApJ に投稿中 (Submitted to ApJ)",
+      "doi": "",
+      "external_url": "",
+      "pdf_url": "",
+      "featured": true,
+      "sort_order": 1
+    },
+    {
+      "id": "pub-002",
+      "category": "Non-Refereed",
+      "year": "2026",
+      "authors": "R. Arai, H. Uchiyama, and T. Saito",
+      "title_en": "First Separation of Iron Lines in the Cataclysmic Variable IGR J14536-5522 with Suzaku/XIS",
+      "title_jp": "",
+      "journal": "Research Notes of the AAS",
+      "volume_page": "2026-10-03",
+      "status_en": "RNAAS (Non-refereed)",
+      "status_jp": "RNAAS（査読なし）",
+      "doi": "",
+      "external_url": "",
+      "pdf_url": "",
+      "featured": false,
+      "sort_order": 2
+    }
+  ],
+  "presentations": [
+    {
+      "id": "pres-001",
+      "category": "Upcoming",
+      "date": "2027-02-22",
+      "title_en": "A Data-Driven, Non-Parametric Method for Continuum Determination in the Era of ALMA-WSU (Talk)",
+      "title_jp": "ALMA-WSU時代に向けたデータ駆動型・ノンパラメトリック連続波推定手法",
+      "conference_en": "ALMA at 15 years: Science, Synergies, and the Road Ahead (PAN-ALMA 2027)",
+      "conference_jp": "PAN-ALMA 2027",
+      "location_en": "Taipei, Taiwan",
+      "location_jp": "台湾・台北",
+      "format": "Oral",
+      "external_url": "https://2027alma.org/",
+      "pdf_url": "",
+      "sort_order": 1
+    },
+    {
+      "id": "pres-002",
+      "category": "Upcoming",
+      "date": "2026-12-24",
+      "title_en": "Separating Spectral Lines and Continuum via Low-Rank and Sparse Decomposition",
+      "title_jp": "低ランク・スパース分解による輝線と連続波の分離",
+      "conference_en": "ALMA Workshop 2026",
+      "conference_jp": "ALMA Workshop 2026",
+      "location_en": "Tokyo, Japan",
+      "location_jp": "東京都",
+      "format": "Oral",
+      "external_url": "https://sites.google.com/view/almaws26-mwngs",
+      "pdf_url": "",
+      "sort_order": 2
+    },
+    {
+      "id": "pres-003",
+      "category": "Upcoming",
+      "date": "2026-12-21",
+      "title_en": "Data-Driven Spectral-Line and Continuum Separation in ALMA Datacubes: Validation with Observational and Mock Data",
+      "title_jp": "ALMAデータキューブにおけるデータ駆動型の輝線・連続波分離：観測データと模擬データによる検証",
+      "conference_en": "ALMA/45m/ASTE Users Meeting 2026",
+      "conference_jp": "ALMA/45m/ASTEユーザーズミーティング2026",
+      "location_en": "NAOJ, Tokyo, Japan",
+      "location_jp": "国立天文台・東京都",
+      "format": "Oral",
+      "external_url": "https://www2.nao.ac.jp/~eaarc/Meetings/ALMAUM2026/",
+      "pdf_url": "",
+      "sort_order": 3
+    },
+    {
+      "id": "pres-004",
+      "category": "Domestic",
+      "date": "2026-11-25",
+      "title_en": "Development of a Spectral-Line and Continuum Separation Method for the Era of ALMA-WSU",
+      "title_jp": "ALMA-WSU時代に向けた輝線・連続波分離手法の開発",
+      "conference_en": "Udenkon Symposium 2026",
+      "conference_jp": "宇電懇シンポジウム2026",
+      "location_en": "Tokyo, Japan",
+      "location_jp": "東京都",
+      "format": "Poster",
+      "external_url": "https://sites.google.com/view/udenkon2026?usp=sharing",
+      "pdf_url": "",
+      "sort_order": 4
+    },
+    {
+      "id": "pres-005",
+      "category": "Seminar",
+      "date": "2026-09-15",
+      "title_en": "A Data-driven, Non-parametric Separation Between Spectral Lines and Continuum from a Datacube",
+      "title_jp": "データキューブからのデータ駆動型・ノンパラメトリックな輝線・連続波分離",
+      "conference_en": "ESO Star and Planet Formation Seminar",
+      "conference_jp": "ESO星・惑星形成セミナー",
+      "location_en": "Garching, Germany",
+      "location_jp": "ドイツ・ガルヒング",
+      "format": "Oral",
+      "external_url": "",
+      "pdf_url": "",
+      "sort_order": 5
+    },
+    {
+      "id": "pres-006",
+      "category": "Seminar",
+      "date": "2026-07-30",
+      "title_en": "",
+      "title_jp": "",
+      "conference_en": "MPIfR Group Seminar",
+      "conference_jp": "マックス・プランク電波天文学研究所 グループセミナー",
+      "location_en": "Bonn, Germany",
+      "location_jp": "ドイツ・ボン",
+      "format": "Oral",
+      "external_url": "",
+      "pdf_url": "",
+      "sort_order": 6
+    },
+    {
+      "id": "pres-007",
+      "category": "International",
+      "date": "2026-06-22",
+      "title_en": "A Data-Driven Method for Continuum Determination a 3D Datacube Using Low-rank and Sparse Matrix Decomposition",
+      "title_jp": "低ランク・スパース行列分解を用いた3次元データキューブにおけるデータ駆動型連続波推定手法",
+      "conference_en": "Behind the Curtain of Dust VI",
+      "conference_jp": "Behind the Curtain of Dust VI",
+      "location_en": "Ishigaki, Japan",
+      "location_jp": "沖縄県・石垣島",
+      "format": "Oral",
+      "external_url": "https://sites.google.com/view/behind-the-curtain-of-dust2026/home",
+      "pdf_url": "",
+      "sort_order": 7
+    },
+    {
+      "id": "pres-008",
+      "category": "International",
+      "date": "2026-05-18",
+      "title_en": "Non-parametric continuum determination in a 3D datacube using a low-rank and sparse matrix decomposition",
+      "title_jp": "低ランク・スパース行列分解を用いた3次元データキューブのノンパラメトリック連続波推定",
+      "conference_en": "The Olympian Symposium 2026",
+      "conference_jp": "The Olympian Symposium 2026",
+      "location_en": "Paralia Katerinis, Greece",
+      "location_jp": "ギリシャ・パラリア・カテリニス",
+      "format": "Poster and Flash Talk",
+      "external_url": "https://olympiansymposium.org/",
+      "pdf_url": "",
+      "sort_order": 8
+    },
+    {
+      "id": "pres-009",
+      "category": "Domestic",
+      "date": "2026-03-04",
+      "title_en": "Disentangling emission lines and continuum in the ALCHEMI 3D datacube using a low-rank and sparse matrix decomposition.",
+      "title_jp": "低ランク・スパース行列分解を用いたALCHEMIの3次元データキューブにおける輝線と連続波の分離",
+      "conference_en": "Astronomical Society of Japan Spring Annual Meeting 2026",
+      "conference_jp": "日本天文学会2026年春季年会",
+      "location_en": "Kyoto, Japan",
+      "location_jp": "京都府",
+      "format": "Oral",
+      "external_url": "https://www.asj.or.jp/en/activities/nenkai/info/",
+      "pdf_url": "",
+      "sort_order": 9
+    },
+    {
+      "id": "pres-010",
+      "category": "Domestic",
+      "date": "2026-02-09",
+      "title_en": "Separation of Spectral Lines and Continuum in a 3D Datacube Using Matrix Decomposition",
+      "title_jp": "行列分解を用いた3次元データキューブにおける輝線と連続波の分離",
+      "conference_en": "The Lifecycle of Matter in and around Galaxies: New Perspectives from Millimeter/Submillimeter Observation",
+      "conference_jp": "銀河内外における物質循環：ミリ波・サブミリ波観測からの新たな展望",
+      "location_en": "Shizuoka, Japan",
+      "location_jp": "静岡県",
+      "format": "Oral",
+      "external_url": "https://sites.google.com/view/nagoya-tokyo-u-retreat-2025/",
+      "pdf_url": "",
+      "sort_order": 10
+    },
+    {
+      "id": "pres-011",
+      "category": "Domestic",
+      "date": "2026",
+      "title_en": "Decoding Galaxies with Data Science!",
+      "title_jp": "データサイエンスで銀河を解き明かす！",
+      "conference_en": "100 Researchers Paper Project at Shizuoka University 2026",
+      "conference_jp": "静岡大学100人論文2026",
+      "location_en": "Shizuoka, Japan (Onsite and Online)",
+      "location_jp": "静岡県・オンライン",
+      "format": "Poster",
+      "external_url": "https://www.gkk.shizuoka.ac.jp/100nin-ronbun/2026/?post_type=r_theme",
+      "pdf_url": "",
+      "sort_order": 11
+    },
+    {
+      "id": "pres-012",
+      "category": "Domestic",
+      "date": "2025-12-23",
+      "title_en": "Matrix decomposition extracting emission line and continuum from the ALCHEMI 3D datacube.",
+      "title_jp": "行列分解によるALCHEMIの3次元データキューブからの輝線・連続波の抽出",
+      "conference_en": "Udenkon Symposium 2025",
+      "conference_jp": "宇電懇シンポジウム2025",
+      "location_en": "Tokyo, Japan",
+      "location_jp": "東京都",
+      "format": "Poster",
+      "external_url": "https://sites.google.com/view/udencon2025fy/home",
+      "pdf_url": "",
+      "sort_order": 12
+    },
+    {
+      "id": "pres-013",
+      "category": "Domestic",
+      "date": "2025-12-15",
+      "title_en": "A low-rank and sparse matrix decomposition of the ALCHEMI 3D datacube.",
+      "title_jp": "ALCHEMIの3次元データキューブの低ランク・スパース行列分解",
+      "conference_en": "ALMA/45m/ASTE Users Meeting 2025",
+      "conference_jp": "ALMA/45m/ASTEユーザーズミーティング2025",
+      "location_en": "NAOJ, Tokyo, Japan",
+      "location_jp": "国立天文台・東京都",
+      "format": "Oral",
+      "external_url": "https://www2.nao.ac.jp/~eaarc/Meetings/ALMAUM2025/",
+      "pdf_url": "",
+      "sort_order": 13
+    },
+    {
+      "id": "pres-017",
+      "category": "Domestic",
+      "date": "2025-10-01",
+      "title_en": "Unravelling the Secrets of Galaxies with Data.",
+      "title_jp": "データで銀河の謎を解き明かす",
+      "conference_en": "100 Researchers Paper Project at Shizuoka University 2025",
+      "conference_jp": "静岡大学100人論文2025",
+      "location_en": "Shizuoka, Japan (Onsite and Online)",
+      "location_jp": "静岡県・オンライン",
+      "format": "Poster",
+      "external_url": "https://www.gkk.shizuoka.ac.jp/100nin-ronbun/2025/?post_type=r_theme",
+      "pdf_url": "",
+      "sort_order": 13.5
+    },
+    {
+      "id": "pres-014",
+      "category": "International",
+      "date": "2025-09-22",
+      "title_en": "A low-rank and sparse matrix decomposition approach for separating emission lines and continuum in a 3D datacube from the ALCHEMI survey.",
+      "title_jp": "低ランク・スパース行列分解を用いたALCHEMIサーベイの3次元データキューブにおける輝線・連続波分離",
+      "conference_en": "East Asian ALMA Science Workshop 2025",
+      "conference_jp": "East Asian ALMA Science Workshop 2025",
+      "location_en": "Kagoshima, Japan",
+      "location_jp": "鹿児島県",
+      "format": "Poster",
+      "external_url": "https://www2.nao.ac.jp/~eaarc/Meetings/EAALMA2025/",
+      "pdf_url": "",
+      "sort_order": 14
+    },
+    {
+      "id": "pres-015",
+      "category": "Domestic",
+      "date": "2025-09-09",
+      "title_en": "A matrix decomposition approach for separating emission lines, continuum, and noise in the ALMA extragalactic line survey ALCHEMI.",
+      "title_jp": "行列分解を用いたALMA系外銀河輝線サーベイALCHEMIにおける輝線・連続波・ノイズの分離",
+      "conference_en": "Astronomical Society of Japan Autumn Annual Meeting 2025",
+      "conference_jp": "日本天文学会2025年秋季年会",
+      "location_en": "Yamaguchi, Japan",
+      "location_jp": "山口県",
+      "format": "Poster",
+      "external_url": "https://www.asj.or.jp/en/activities/nenkai/info/",
+      "pdf_url": "",
+      "sort_order": 15
+    },
+    {
+      "id": "pres-016",
+      "category": "Domestic",
+      "date": "2025-09-09",
+      "title_en": "Photometric and Spectroscopic Analysis of the Cataclysmic Variable IGR J14536−5522 with Suzaku/XIS.",
+      "title_jp": "すざく衛星XISを用いた激変星IGR J14536−5522の測光・分光解析",
+      "conference_en": "Astronomical Society of Japan Autumn Annual Meeting 2025",
+      "conference_jp": "日本天文学会2025年秋季年会",
+      "location_en": "Yamaguchi, Japan",
+      "location_jp": "山口県",
+      "format": "Poster and Flash Talk",
+      "external_url": "https://www.asj.or.jp/en/activities/nenkai/info/",
+      "pdf_url": "",
+      "sort_order": 16
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-001",
+      "date": "2025 – Present",
+      "is_current": true,
+      "title_en": "M.Sc. in Physics",
+      "title_jp": "理学専攻 修士課程 (M.Sc. in Physics)",
+      "description_en": "Shizuoka University",
+      "description_jp": "静岡大学大学院 総合科学技術研究科",
+      "sort_order": 1
+    },
+    {
+      "id": "edu-002",
+      "date": "2021 – 2025",
+      "is_current": false,
+      "title_en": "B.Sc. in Physics",
+      "title_jp": "物理学科 学士課程 (B.Sc. in Physics)",
+      "description_en": "Shizuoka University",
+      "description_jp": "静岡大学 理学部",
+      "sort_order": 2
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-001",
+      "category": "Research Visit",
+      "date": "Apr 2026 – Mar 2027",
+      "is_current": true,
+      "title_en": "National Astronomical Observatory of Japan (NAOJ)",
+      "title_jp": "国立天文台 (NAOJ)",
+      "description_en": "Special Joint Research Student",
+      "description_jp": "受託大学院生 (Special Joint Research Student)",
+      "sort_order": 1
+    },
+    {
+      "id": "exp-002",
+      "category": "Research Visit",
+      "date": "Aug – Sep 2026",
+      "is_current": false,
+      "title_en": "European Southern Observatory (ESO)",
+      "title_jp": "欧州南天天文台 (ESO)",
+      "description_en": "Garching, Germany",
+      "description_jp": "ドイツ・ガルヒング (Garching, Germany)",
+      "sort_order": 2
+    },
+    {
+      "id": "exp-003",
+      "category": "Research Visit",
+      "date": "Jul – Aug 2026",
+      "is_current": false,
+      "title_en": "Max Planck Institute for Radio Astronomy (MPIfR)",
+      "title_jp": "マックス・プランク電波天文学研究所 (MPIfR)",
+      "description_en": "Bonn, Germany",
+      "description_jp": "ドイツ・ボン (Bonn, Germany)",
+      "sort_order": 3
+    }
+  ],
+  "grants": [
+    {
+      "id": "grant-001",
+      "date_en": "2027",
+      "date_jp": "2027年",
+      "featured": false,
+      "title_en": "ALMA at 15 years: Science, Synergies, and the Road Ahead (PAN-ALMA 2027)",
+      "title_jp": "PAN-ALMA 2027 国際学会参加支援",
+      "description_en": "Conference Participation Support",
+      "description_jp": "",
+      "sort_order": 1
+    },
+    {
+      "id": "grant-002",
+      "date_en": "2025",
+      "date_jp": "2025年度",
+      "featured": false,
+      "title_en": "Foundation for Promotion of Astronomy",
+      "title_jp": "天文学振興財団 国際研究集会参加助成",
+      "description_en": "Travel Grant for Participation in International Scientific Meetings",
+      "description_jp": "",
+      "sort_order": 2
+    }
+  ],
+  "awards": [],
+  "skills": [
+    {
+      "id": "skill-01",
+      "category": "Programming & Data Science",
+      "name": "Python",
+      "sort_order": 1
+    },
+    {
+      "id": "skill-02",
+      "category": "Programming & Data Science",
+      "name": "NumPy",
+      "sort_order": 2
+    },
+    {
+      "id": "skill-03",
+      "category": "Programming & Data Science",
+      "name": "SciPy",
+      "sort_order": 3
+    },
+    {
+      "id": "skill-04",
+      "category": "Programming & Data Science",
+      "name": "Matplotlib",
+      "sort_order": 4
+    },
+    {
+      "id": "skill-05",
+      "category": "Programming & Data Science",
+      "name": "scikit-learn",
+      "sort_order": 5
+    },
+    {
+      "id": "skill-06",
+      "category": "Astronomy & Documentation",
+      "name": "Astropy",
+      "sort_order": 6
+    },
+    {
+      "id": "skill-07",
+      "category": "Astronomy & Documentation",
+      "name": "CARTA",
+      "sort_order": 7
+    },
+    {
+      "id": "skill-08",
+      "category": "Astronomy & Documentation",
+      "name": "HEASOFT",
+      "sort_order": 8
+    },
+    {
+      "id": "skill-09",
+      "category": "Astronomy & Documentation",
+      "name": "LaTeX",
+      "sort_order": 9
+    }
+  ],
+  "links": [
+    {
+      "id": "link-aff",
+      "category": "Affiliation",
+      "title_en": "Affiliation",
+      "title_jp": "所属",
+      "value_en": "Shizuoka University / National Astronomical Observatory of Japan (NAOJ)",
+      "value_jp": "静岡大学大学院 総合科学技術研究科 / 国立天文台 (NAOJ)",
+      "external_url": "",
+      "sort_order": 1
+    },
+    {
+      "id": "link-orcid",
+      "category": "Profile",
+      "title_en": "ORCID",
+      "title_jp": "ORCID",
+      "value_en": "0009-0000-3917-0769",
+      "value_jp": "0009-0000-3917-0769",
+      "external_url": "https://orcid.org/0009-0000-3917-0769",
+      "sort_order": 3
+    },
+    {
+      "id": "link-cv",
+      "category": "CV_PDF",
+      "title_en": "Curriculum Vitae (PDF)",
+      "title_jp": "履歴書・業績リスト (PDF)",
+      "value_en": "",
+      "value_jp": "",
+      "external_url": "",
+      "sort_order": 6
+    }
+  ],
+  "year": 2026
+}
