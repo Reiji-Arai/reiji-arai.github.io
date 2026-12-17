@@ -232,4 +232,5 @@ def main():
     a=p.parse_args()
     if a.out.exists():shutil.rmtree(a.out)
     Builder(a.cms,a.out,a.css).build()
+    shutil.copy2(Path(__file__).with_name("google760345ee994c3321.html"), a.out)
 if __name__=="__main__":main()
