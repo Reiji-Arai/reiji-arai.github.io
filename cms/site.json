@@ -20,6 +20,30 @@
   },
   "news": [
     {
+      "id": "news-003",
+      "date": "2026-12",
+      "title_en": "A Presentation at the the ALMA Woekshop 2026!",
+      "title_jp": "ALMA Workshop 2026に参加しました！",
+      "image_url": "images/88f1b9c7676728cf94ccaf93622230b0a0a54a912e194ce01aa19733cd1e19ea.png",
+      "description_en": "I attended the ALMA Woekshop 2026 \"From Molecular Clouds to Galaxy Evolution: Lessons from the Milky Way and Nearby Galaxies\" held at the Seikei University and gave an oral presentation!\n\nIt was interesting to exchange ideas with researchers and students from different research backgrounds.",
+      "description_jp": "成蹊大学で行われたALMA Workshop 2026\n\"From Molecular Clouds to Galaxy Evolution: Lessons from the Milky Way and Nearby Galaxies\"に参加し、口頭発表をいたしました。\n\n普段議論のできない分野の方と交流ができ、非常に面白い研究会でした。\n\np.s. 斉藤さんお疲れ様でした。",
+      "external_url": "https://sites.google.com/view/almaws26-mwngs",
+      "featured": false,
+      "sort_order": 4
+    },
+    {
+      "id": "news-002",
+      "date": "2026-12",
+      "title_en": "Presented My Research at the ALMA/45m/ASTE Users Meeting 2026!",
+      "title_jp": "ALMA/45m/ASTE Users Meeting 2026 で口頭発表を行いました！",
+      "image_url": "images/f3d33ea1618b5278b3358f6d5b692f4acf899f3682e70f1ecd1f8e5ab078e67c.png",
+      "description_en": "I attended the ALMA/45m/ASTE Users Meeting 2026, held at the NAOJ, and gave an oral presentation.\nThank you very much for duscussion about my matrix decomposition method!",
+      "description_jp": "国立天文台で行われたALMA/45m/ASTE Users Meeting 2026に参加し、口頭発表をいたしました。\n今後の展望についての議論を行うことができ、非常に有意義な時間を過ごすことができました！",
+      "external_url": "https://www2.nao.ac.jp/~eaarc/Meetings/ALMAUM2026/",
+      "featured": false,
+      "sort_order": 5
+    },
+    {
       "id": "news-001",
       "date": "2026-12",
       "title_en": "My Website Is Now Live!",
@@ -29,7 +53,7 @@
       "description_jp": "個人の研究ウェブサイトを開設しました。\n今後は、研究活動や論文、学会発表、研究に関する近況などを随時更新していきます。",
       "external_url": "",
       "featured": false,
-      "sort_order": 1
+      "sort_order": 10
     }
   ],
   "research": [
@@ -118,7 +142,7 @@
     },
     {
       "id": "pres-002",
-      "category": "Upcoming",
+      "category": "Domestic",
       "date": "2026-12-24",
       "title_en": "Separating Spectral Lines and Continuum via Low-Rank and Sparse Decomposition",
       "title_jp": "Separating Spectral Lines and Continuum via Low-Rank and Sparse Decomposition",
@@ -133,7 +157,7 @@
     },
     {
       "id": "pres-003",
-      "category": "Upcoming",
+      "category": "Domestic",
       "date": "2026-12-21",
       "title_en": "Data-Driven Spectral-Line and Continuum Separation in ALMA Datacubes: Validation with Observational and Mock Data",
       "title_jp": "Data-Driven Spectral-Line and Continuum Separation in ALMA Datacubes: Validation with Observational and Mock Data",
